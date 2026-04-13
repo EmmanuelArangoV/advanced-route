@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaaS Mini-Admin (Vanilla)</title>
+    <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div class="app-container">
+    <header class="main-header">
+        <h1>MiniAdmin</h1>
+        <nav class="main-nav">
+            <button id="nav-users" class="active">Usuarios</button>
+            <button id="nav-clients">Clientes</button>
+        </nav>
+    </header>
+
+    <main class="content-area">
+        <section class="action-bar">
+            <h2 id="section-title">Usuarios</h2>
+            <button id="btn-new" class="btn-primary">Nuevo +</button>
+        </section>
+
+        <div id="data-table-container">
+        </div>
+    </main>
+</div>
+
+<div id="form-modal" class="modal hidden">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h3 id="modal-title">Nuevo Usuario</h3>
+        <form id="crud-form">
+        </form>
+    </div>
+</div>
+
+<script type="module" src="dist/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "id": "1775950961653",
+      "name": "Emmanuel Arango Velasquez",
+      "email": "emma122120063a@gmail.com",
+      "role": "TL"
+    }
+  ],
+  "clients": [
+    {
+      "id": "1775951011842",
+      "companyName": "Hola",
+      "contactName": "Carolina",
+      "email": "admin@lib.com"
+    }
+  ]
+}

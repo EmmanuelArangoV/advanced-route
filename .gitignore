@@ -1,0 +1,59 @@
+/.idea
+/.vscode
+
+# Sistema / OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Node.js dependencies (ignore in every subfolder)
+node_modules/
+**/node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Build / output
+.next/
+**/.next/
+dist/
+build/
+out/
+/.vite/
+.parcel-cache/
+
+# Coverage
+coverage/
+coverage/*
+
+# Environment files
+.env
+.env.*
+
+# TypeScript
+*.tsbuildinfo
+
+# Package managers cache
+.pnp/
+.pnp.js
+
+# Misc
+.cache/
+.serverless/
+.vercel/
+/.turbo/
+
+# Temporary files
+*.tmp
+*.temp
+

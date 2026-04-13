@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "lib": ["DOM", "DOM.Iterable", "ESNext"],
+    "module": "ESNext",         // Fundamental para que el navegador entienda los módulos
+    "moduleResolution": "bundler", // Ayuda a encontrar las rutas de tus archivos
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "rootDir": "./src",         // Donde está tu código .ts
+    "outDir": "./dist"          // Donde se guardará el .js
+  },
+  "include": ["src/**/*"]
+}

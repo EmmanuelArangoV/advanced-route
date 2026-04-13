@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>El Espejo de Oesed — Revela tu Verdad</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+  <main class="stage">
+    <header class="header">
+      <h1 class="title">¿Qué anhela tu corazón?</h1>
+      <p class="subtitle">Susurra tu deseo y el Espejo revelará tu mentor, rival y la casa que te refleja.</p>
+    </header>
+
+    <section class="input-area">
+      <form id="mirror-form" class="mirror-form">
+        <label for="prompt" class="sr-only">Describe tu anhelo</label>
+        <textarea id="prompt" name="prompt" placeholder="Escribe aquí..." rows="4" required></textarea>
+        <div class="actions">
+          <button type="submit" id="reveal-btn" class="btn">Revelar mi Verdad</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="results" class="results" aria-live="polite">
+      <div class="card" id="mentor-card" data-state="hidden">
+        <div class="avatar"><img alt="mentor" src=""/></div>
+        <div class="meta">
+          <div class="name"></div>
+          <div class="score"></div>
+        </div>
+      </div>
+
+      <div class="card" id="rival-card" data-state="hidden">
+        <div class="avatar"><img alt="rival" src=""/></div>
+        <div class="meta">
+          <div class="name"></div>
+          <div class="score"></div>
+        </div>
+      </div>
+
+      <div class="card house" id="house-card" data-state="hidden">
+        <div class="shield" aria-hidden="true"></div>
+        <div class="meta">
+          <div class="house-name"></div>
+        </div>
+      </div>
+    </section>
+
+    <div id="loading" class="loading" aria-hidden="true">
+      <div class="smoke"></div>
+      <div class="orb"></div>
+    </div>
+  </main>
+
+  <script src="./dist/main.js" type="module"></script>
+</body>
+</html>
+

@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@source "../**/*.{ts,tsx,html}";
+
+@theme {
+  --color-brand: #3b82f6;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900;
+}
+
+nextjs-portal {
+  display: none !important;
+}
